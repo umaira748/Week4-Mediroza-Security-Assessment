@@ -58,38 +58,50 @@ Severity is provisional and should be adjusted to the verified scope, impact, an
 ## Evidence / Screenshots
 
 ### Authentication Assessment
-<p align="center">
-  <img src="./Screenshot%2026-11-28%100429.png" width="90%">
-</p>
+
+
+<img width="1920" height="820" alt="Screenshot 2026-11-28 232537" src="https://github.com/user-attachments/assets/c4367468-2706-41c2-b3d1-757f278d3e4f" />
+
+
 
 <p align="center">
-  <img src="./Screenshot%2026-11-28%101844.png" width="90%">
+  <img src="./Screenshot%202026-11-28%20100734.png" width="90%">
 </p>
 
 ### PDF Security Assessment
+
 <p align="center">
-  <img src="./Screenshot%2026-11-28%101901.png" width="90%">
+  <img src="./Screenshot%202026-11-28%20100429.png" width="90%">
 </p>
 
 <p align="center">
-  <img src="./Screenshot%2026-11-28%232537.png" width="90%">
+  <img src="./Screenshot%202026-11-28%20101844.png" width="90%">
+</p>
+
+
+<p align="center">
+  <img src="./Screenshot%202026-11-28%20101901.png" width="90%">
+</p>
+
+<p align="center">
+  <img src="./Screenshot_2026-11-28%20232537.png" width="90%">
 </p>
 
 ### Metadata Analysis
 <p align="center">
-  <img src="./Screenshot%2026-11-28_01_06_10.png" width="90%">
+  <img src="./Screenshot_2026-11-28_01_06_10.png" width="90%">
 </p>
 
 
 ### Legacy Backup Discovery
 <p align="center">
-  <img src="./Screenshot%2026-11-28_01_07_33.png" width="90%">
+  <img src="./Screenshot_2026-11-28_01_07_33.png" width="90%">
 </p>
 
 
 ### Database Exposure Assessment
 <p align="center">
-  <img src="./Screenshot%2026-11-28_01_07_33.png" width="90%">
+  <img src="./Screenshot_2026-11-28_01_07_33.png" width="90%">
 </p>
 
 

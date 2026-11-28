@@ -59,7 +59,7 @@ Severity is provisional and should be adjusted to the verified scope, impact, an
 
 ### Authentication Assessment
 <p align="center">
-  <img src="./(Screenshot%2026-11-28%100429.png" width="90%">
+  <img src="./Screenshot%2026-11-28%100429.png" width="90%">
 </p>
 
 <p align="center">
@@ -68,28 +68,28 @@ Severity is provisional and should be adjusted to the verified scope, impact, an
 
 ### PDF Security Assessment
 <p align="center">
-  <img src="./Screenshot 2026-11-28%101901.png" width="90%">
+  <img src="./Screenshot%2026-11-28%101901.png" width="90%">
 </p>
 
 <p align="center">
-  <img src="./Screenshot 2026-11-28%232537.png" width="90%">
+  <img src="./Screenshot%2026-11-28%232537.png" width="90%">
 </p>
 
 ### Metadata Analysis
 <p align="center">
-  <img src="./Screenshot 2026-11-28_01_06_10.png" width="90%">
+  <img src="./Screenshot%2026-11-28_01_06_10.png" width="90%">
 </p>
 
 
 ### Legacy Backup Discovery
 <p align="center">
-  <img src="./(Screenshot 2026-11-28_01_07_33.png" width="90%">
+  <img src="./Screenshot%2026-11-28_01_07_33.png" width="90%">
 </p>
 
 
 ### Database Exposure Assessment
 <p align="center">
-  <img src="./Screenshot 2026-11-28_01_07_33.png" width="90%">
+  <img src="./Screenshot%2026-11-28_01_07_33.png" width="90%">
 </p>
 
 

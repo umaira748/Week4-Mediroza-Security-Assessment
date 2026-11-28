@@ -58,19 +58,40 @@ Severity is provisional and should be adjusted to the verified scope, impact, an
 ## Evidence / Screenshots
 
 ### Authentication Assessment
-![Authentication Assessment](Screenshot%2026-11-28%100429.png)
-![Authentication Assessment](Screenshot%2026-11-28%101844.png)
+<p align="center">
+  <img src="./(Screenshot%2026-11-28%100429.png" width="90%">
+</p>
+
+<p align="center">
+  <img src="./Screenshot%2026-11-28%101844.png" width="90%">
+</p>
+
 ### PDF Security Assessment
-![PDF Security Assessment](Screenshot%2026-11-28%101901.png)
-![PDF Security Assessment](Screenshot%2026-11-28%232537.png)
+<p align="center">
+  <img src="./Screenshot 2026-11-28%101901.png" width="90%">
+</p>
+
+<p align="center">
+  <img src="./Screenshot 2026-11-28%232537.png" width="90%">
+</p>
+
 ### Metadata Analysis
-![Metadata Analysis](Screenshot%2026-11-28_01_06_10.png)
+<p align="center">
+  <img src="./Screenshot 2026-11-28_01_06_10.png" width="90%">
+</p>
+
 
 ### Legacy Backup Discovery
-![Legacy Backup Discovery](Screenshot%2026-11-28_01_07_33.png)
+<p align="center">
+  <img src="./(Screenshot 2026-11-28_01_07_33.png" width="90%">
+</p>
+
 
 ### Database Exposure Assessment
-![Database Exposure](Screenshot%2026-11-28_01_07_33.png)
+<p align="center">
+  <img src="./Screenshot 2026-11-28_01_07_33.png" width="90%">
+</p>
+
 
 ## Scope & Ethics
 This project is presented as an authorized training-lab exercise. Testing real systems requires explicit written authorization and a defined scope. The public portfolio intentionally avoids operational exploitation instructions and sensitive data.

@@ -56,19 +56,22 @@ Severity is provisional and should be adjusted to the verified scope, impact, an
 - Apply least privilege, supported software versions, monitoring, and an incident-response process.
 
 ## Evidence / Screenshots
-Add **redacted** evidence only. Do not commit:
-- patient names, IDs, dates of birth, test results, or report pages
-- staff contact details, national identifiers, salary data, shareholder records
-- passwords, hashes, session tokens, raw SQL dumps, or unredacted target paths
 
-Suggested safe image filenames:
-- `Screenshot 2026-11-28 100429.png`
-- `Screenshot 2026-11-28 100734.png`
-- `Screenshot 2026-11-28 101844.png `
-- `Screenshot 2026-11-28 101901.png `
--  `Screenshot 2026-11-28 232537.png`
--  `Screenshot 2026-11-28_01_06_10.png`
--  `Screenshot 2026-11-28_01_07_33.png `
+### Authentication Assessment
+![Authentication Assessment](Screenshot%2026-11-28%100429.png)
+![Authentication Assessment](Screenshot%2026-11-28%101844.png)
+### PDF Security Assessment
+![PDF Security Assessment](Screenshot%2026-11-28%101901.png)
+![PDF Security Assessment](Screenshot%2026-11-28%232537.png)
+### Metadata Analysis
+![Metadata Analysis](Screenshot%2026-11-28_01_06_10.png)
+
+### Legacy Backup Discovery
+![Legacy Backup Discovery](Screenshot%2026-11-28_01_07_33.png)
+
+### Database Exposure Assessment
+![Database Exposure](Screenshot%2026-11-28_01_07_33.png)
+
 ## Scope & Ethics
 This project is presented as an authorized training-lab exercise. Testing real systems requires explicit written authorization and a defined scope. The public portfolio intentionally avoids operational exploitation instructions and sensitive data.
 
